@@ -1,1 +1,1 @@
-Welcome to the emotional_fitness github center!
+Welcome to the Emotional Fitness Github Center!
