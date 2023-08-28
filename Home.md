@@ -1,1 +1,1 @@
-Welcome to the emotional_fitness wiki!
+Welcome to the emotional_fitness github center!
