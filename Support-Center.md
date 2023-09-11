@@ -8,11 +8,10 @@ Your wellbeing is our priority, and we are here to support you.
 
 Getting started with Emotional Fitness is simple and intuitive. Follow these steps to begin your journey towards emotional well-being:
 
-1. Download the App: Find 'Emotional Fitness' on Google Play or the App Store and download it to your device.
+1. Download the App: Find 'Emotional Fitness' on Google Play or the App Store and download it to your device. The app has been primarily designed as a mobile phone app so, if possible, install it in a mobile phone environment.
 2. Sign Up: Open the app and sign up using your email address and your name (or nickname). You'll be guided through a quick and easy registration process.
 3. Explore Features: Navigate through the app to explore various features such as tests, daily challenges, daily check-ups, and insightful analytics. Watch the videos of each area and challenge to clarify what you have to do.
 4. Start Your Journey: Begin with a test in a certain area that you want to improve, and take a couple of daily challenges to kickstart your emotional fitness journey.
-
 
 **2. How to reset your password?**
 
@@ -24,7 +23,7 @@ If you forget your password or wish to reset it for security reasons, you can do
 
 **3. How to change the language settings?**
 
-To enhance your user experience, the Emotional Fitness app allows you to choose your preferred language. To change the language settings, follow these steps:
+To enhance your user experience, the Emotional Fitness app allows you to choose your preferred language. However, please notice that the app has been primarily designed in English and the rest are automatic translations so, if possible, we recommend using the English language. To change the language settings, follow these steps:
 
 1. Navigate to the 'Settings' page in the app.
 2. Find and tap on 'Change language'.
@@ -64,20 +63,21 @@ The Emotional Fitness app offers a range of features designed to help you unders
 ## Troubleshooting
 
 Encountering issues while using the Emotional Fitness app? We are here to help. Below are the main subsections with guides to help you resolve common problems:
+
 **1. App Installation Issues**
 
 * Insufficient Storage Space: If you are unable to install the app due to insufficient storage space, try clearing some space by deleting unused apps or files.
 * Compatibility Issues: Ensure your device meets the minimum system requirements needed to run the Emotional Fitness app.
 * Download Errors: If you encounter errors during the download process, check your internet connection and try downloading the app again.
 
-2. Login Problems
+**2. Login Problems**
 
-    Forgotten Password: If you forget your password, go to the login page and click on "Forgot Password" to reset it.
-    Account Locked: If your account is locked due to multiple unsuccessful login attempts, try resetting your password or contact support for assistance.
-    Email Not Recognized: Ensure you are using the email address associated with your Emotional Fitness account. If the issue persists, you may need to re-register.
+* Forgotten Password: If you forget your password, go to the Sign-in page and click on "Forgot Password" to reset it.
+* Account Locked: If your account is locked due to multiple unsuccessful login attempts, try resetting your password or contact support for assistance.
+* Email Not Recognized: Ensure you are using the email address associated with your Emotional Fitness account. If the issue persists, you may need to re-register.
 
-3. Bug Fixes and Workarounds
+**3. Bug Fixes and Workarounds**
 
-    App Crashes: If the app crashes frequently, try restarting your device or reinstalling the app.
-    Feature Malfunctions: If a feature is not working as expected, check for updates in the app store as we regularly release fixes for known issues.
-    Reporting a Bug: If you encounter a bug, please report it through the app or contact our support team with details of the issue to help us resolve it promptly.
+* App Crashes: If the app crashes frequently, try restarting your device or reinstalling the app.
+* Feature Malfunctions: If a feature is not working as expected, check for updates in the app store as we regularly release fixes for known issues.
+* Reporting a Bug: If you encounter a bug, please report it through the app or contact our support team with details of the issue to help us resolve it promptly.
