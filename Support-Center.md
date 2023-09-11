@@ -97,6 +97,7 @@ We are constantly working to enhance your experience with the Emotional Fitness 
 
 Remember, your feedback is instrumental in helping us shape the future of the Emotional Fitness app. We look forward to hearing from you!
 
-Resources
+# Resources
 
-YouTube Channel: https://www.youtube.com/@Emotional.Fitness-app/featured
+**YouTube Channel:** 
+https://www.youtube.com/@Emotional.Fitness-app/featured
