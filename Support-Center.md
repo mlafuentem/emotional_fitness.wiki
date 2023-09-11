@@ -73,11 +73,11 @@ Encountering issues while using the Emotional Fitness app? We are here to help. 
 **2. Login Problems**
 
 * Forgotten Password: If you forget your password, go to the Sign-in page and click on "Forgot Password" to reset it.
-* Account Locked: If your account is locked due to multiple unsuccessful login attempts, try resetting your password or contact support for assistance.
+* Account Locked: If your account is locked due to multiple unsuccessful login attempts, try resetting your password or contact support for assistance. E-mail: emotional.fitness.app@gmail.com
 * Email Not Recognized: Ensure you are using the email address associated with your Emotional Fitness account. If the issue persists, you may need to re-register.
 
 **3. Bug Fixes and Workarounds**
 
 * App Crashes: If the app crashes frequently, try restarting your device or reinstalling the app.
 * Feature Malfunctions: If a feature is not working as expected, check for updates in the app store as we regularly release fixes for known issues.
-* Reporting a Bug: If you encounter a bug, please report it through the app or contact our support team with details of the issue to help us resolve it promptly.
+* Reporting a Bug: If you encounter a bug, please report it through our support team with details of the issue to help us resolve it promptly. Thanks! E-mail: emotional.fitness.app@gmail.com
