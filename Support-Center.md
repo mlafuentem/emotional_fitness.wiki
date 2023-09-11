@@ -60,3 +60,24 @@ The Emotional Fitness app offers a range of features designed to help you unders
 1. Tests with Personalized Feedback: Take various tests to understand your emotional state better and receive personalized feedback and advice.
 2. Daily Challenges: Engage in daily challenges that guide you to work on different aspects of your emotional fitness.
 3. Insightful Analytics: Track your progress through detailed analytics and understand your emotional journey better. This includes tracking your test results and monitoring the results of your daily check-ups.
+
+## Troubleshooting
+
+Encountering issues while using the Emotional Fitness app? We are here to help. Below are the main subsections with guides to help you resolve common problems:
+**1. App Installation Issues**
+
+* Insufficient Storage Space: If you are unable to install the app due to insufficient storage space, try clearing some space by deleting unused apps or files.
+* Compatibility Issues: Ensure your device meets the minimum system requirements needed to run the Emotional Fitness app.
+* Download Errors: If you encounter errors during the download process, check your internet connection and try downloading the app again.
+
+2. Login Problems
+
+    Forgotten Password: If you forget your password, go to the login page and click on "Forgot Password" to reset it.
+    Account Locked: If your account is locked due to multiple unsuccessful login attempts, try resetting your password or contact support for assistance.
+    Email Not Recognized: Ensure you are using the email address associated with your Emotional Fitness account. If the issue persists, you may need to re-register.
+
+3. Bug Fixes and Workarounds
+
+    App Crashes: If the app crashes frequently, try restarting your device or reinstalling the app.
+    Feature Malfunctions: If a feature is not working as expected, check for updates in the app store as we regularly release fixes for known issues.
+    Reporting a Bug: If you encounter a bug, please report it through the app or contact our support team with details of the issue to help us resolve it promptly.
