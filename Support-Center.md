@@ -53,7 +53,7 @@ Yes, the Emotional Fitness app supports dark mode to provide a comfortable viewi
 1. Go to the 'Settings' page in the app.
 2. Toggle on the 'Dark Mode' option to activate it.
 
-7. Understanding the main features of the app
+**7. Understanding the main features of the app**
 
 The Emotional Fitness app offers a range of features designed to help you understand and improve your emotional well-being. Here are the main features:
 
