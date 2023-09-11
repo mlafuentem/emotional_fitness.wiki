@@ -4,7 +4,7 @@ Welcome to the Emotional Fitness Support Center!
 Your wellbeing is our priority, and we are here to support you.
 
 ## FAQs
-1. How to get started with Emotional Fitness?
+**1. How to get started with Emotional Fitness?**
 
 Getting started with Emotional Fitness is simple and intuitive. Follow these steps to begin your journey towards emotional well-being:
 
@@ -14,7 +14,7 @@ Getting started with Emotional Fitness is simple and intuitive. Follow these ste
 4. Start Your Journey: Begin with a test in a certain area that you want to improve, and take a couple of daily challenges to kickstart your emotional fitness journey.
 
 
-2. How to reset your password?
+**2. How to reset your password?**
 
 If you forget your password or wish to reset it for security reasons, you can do so through the app settings page. Here’s how:
 
