@@ -96,3 +96,7 @@ We are inspired by your journey and would love to hear your testimonials and sto
 We are constantly working to enhance your experience with the Emotional Fitness app. Stay tuned for these exciting updates and more. We are open to your suggestions and encourage you to share your ideas for features you’d like to see in future updates. [emotional.fitness.app@gmail.com](mailto:emotional.fitness.app@gmail.com) Thanks!
 
 Remember, your feedback is instrumental in helping us shape the future of the Emotional Fitness app. We look forward to hearing from you!
+
+Resources
+
+YouTube Channel: https://www.youtube.com/@Emotional.Fitness-app/featured
