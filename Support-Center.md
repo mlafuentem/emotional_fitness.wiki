@@ -13,6 +13,7 @@ Getting started with Emotional Fitness is simple and intuitive. Follow these ste
 3. Explore Features: Navigate through the app to explore various features such as tests, daily challenges, daily check-ups, and insightful analytics. Watch the videos of each area and challenge to clarify what you have to do.
 4. Start Your Journey: Begin with a test in a certain area that you want to improve, and take a couple of daily challenges to kickstart your emotional fitness journey.
 
+
 2. How to reset your password?
 
 If you forget your password or wish to reset it for security reasons, you can do so through the app settings page. Here’s how:
