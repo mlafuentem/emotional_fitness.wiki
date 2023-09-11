@@ -7,6 +7,7 @@ Your wellbeing is our priority, and we are here to support you.
 1. How to get started with Emotional Fitness?
 
 Getting started with Emotional Fitness is simple and intuitive. Follow these steps to begin your journey towards emotional well-being:
+
 1. Download the App: Find 'Emotional Fitness' on Google Play or the App Store and download it to your device.
 2. Sign Up: Open the app and sign up using your email address and your name (or nickname). You'll be guided through a quick and easy registration process.
 3. Explore Features: Navigate through the app to explore various features such as tests, daily challenges, daily check-ups, and insightful analytics. Watch the videos of each area and challenge to clarify what you have to do.
