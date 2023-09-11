@@ -17,7 +17,6 @@ Getting started with Emotional Fitness is simple and intuitive. Follow these ste
 **2. How to reset your password?**
 
 If you forget your password or wish to reset it for security reasons, you can do so through the app settings page. Here’s how:
-
 1. Go to the 'Settings' page in the app.
 2. Find and tap on 'Change my Password'.
 3. Enter your registered email address.
